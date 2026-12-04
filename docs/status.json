@@ -1,23 +1,23 @@
 {
-  "updated_utc": "2026-12-04T04:32:16+00:00",
-  "total": 21,
+  "updated_utc": "2026-12-04T15:02:15+00:00",
+  "total": 19,
   "by_country": {
+    "CA": 1,
     "US": 3,
-    "RU": 5,
-    "NL": 3,
-    "PL": 1,
-    "DE": 3,
+    "AU": 1,
     "CZ": 1,
-    "IT": 1,
-    "FR": 1,
-    "FI": 3
+    "GB": 1,
+    "DE": 3,
+    "NL": 3,
+    "RU": 5,
+    "FI": 1
   },
   "russia_count": 5,
   "sources": {
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 299",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 104",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 472",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 52",
     "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 0",
-    "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-all.txt": "ошибка: HTTP Error 429: Too Many Requests",
+    "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 0",
     "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 0",
     "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 0"
   }
