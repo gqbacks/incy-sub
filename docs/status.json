@@ -1,19 +1,20 @@
 {
-  "updated_utc": "2026-12-24T18:55:29+00:00",
-  "total": 10,
+  "updated_utc": "2026-12-25T01:26:30+00:00",
+  "total": 16,
   "by_country": {
-    "CA": 1,
     "US": 3,
-    "FI": 2,
-    "HK": 1,
+    "CA": 1,
     "EE": 1,
-    "PL": 1,
-    "RU": 1
+    "FR": 1,
+    "JP": 1,
+    "NL": 3,
+    "FI": 1,
+    "RU": 5
   },
-  "russia_count": 1,
+  "russia_count": 5,
   "sources": {
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 133",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 3",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 145",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 32",
     "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 0",
     "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 0",
     "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 0",
