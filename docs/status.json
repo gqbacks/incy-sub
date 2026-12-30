@@ -1,23 +1,20 @@
 {
-  "updated_utc": "2026-12-30T06:49:05+00:00",
-  "total": 16,
+  "updated_utc": "2026-12-30T19:43:24+00:00",
+  "total": 7,
   "by_country": {
-    "DE": 3,
-    "CA": 1,
-    "JP": 1,
-    "HK": 1,
-    "LU": 1,
-    "NL": 3,
     "US": 3,
-    "FI": 3
+    "CA": 1,
+    "RU": 1,
+    "SE": 1,
+    "PL": 1
   },
-  "russia_count": 0,
+  "russia_count": 1,
   "sources": {
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 415",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 9",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 43",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 2",
     "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 0",
     "https://gitlab.com/igareck/vpn-configs-for-russia/-/raw/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 0",
-    "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/BLACK_VLESS_RUS.txt": "ok, новых ключей: 0",
-    "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/WHITE-CIDR-RU-all.txt": "ok, новых ключей: 0"
+    "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/BLACK_VLESS_RUS.txt": "ошибка: IncompleteRead(40960 bytes read, 1511 more expected)",
+    "https://codeberg.org/igareck/vpn-configs-for-russia/raw/branch/main/WHITE-CIDR-RU-all.txt": "ошибка: IncompleteRead(4096 bytes read, 1146 more expected)"
   }
 }
